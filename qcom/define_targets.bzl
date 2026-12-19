@@ -53,17 +53,19 @@ def define_target(target, dtbos, dtbs):
     native.filegroup(
         name = "{}_dtb_bins".format(base_target),
         srcs = target_dtb_list,
+        visibility = ["//soc-repo:__pkg__"],
     )
 
     native.filegroup(
         name = "{}_dtbos".format(base_target),
         srcs = target_dtbo_list,
+        visibility = ["//soc-repo:__pkg__"],
     )
 
     pkg_files(
         name = "{}_dt_files".format(base_target),
         srcs = target_dt_bins,
-        visibility = ["//visibility:private"],
+        visibility = ["//soc-repo:__pkg__"],
         renames = {
             src: "_".join(src.split("_")[1:])
             for src in target_dt_bins
