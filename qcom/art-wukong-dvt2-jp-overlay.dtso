@@ -24,6 +24,6 @@
 		psy-name = "usb_info";
 		dev-type = <6>;
 		dev-role = <0>;
-		cid-cfg = <0x03>; //b[0]: CidSupported, b[1]: CidSwDetUsed, b[2-3]: CidMitigateRole, b[4-7]: reserved
+		cid-cfg = <0x05>; //b[0]: CidSupported, b[1]: CidSwDetUsed, b[2-3]: CidMitigateRole, b[4-7]: reserved
 	};
 };
